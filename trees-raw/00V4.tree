@@ -1,0 +1,58 @@
+\title{[BC01] Prelude and Fugue in F minor, BVW 881}
+\author{bach}
+\import{base-macros}
+\tag{repertoire}
+\tag{polished}
+
+\subtree{
+  \title{Prelude}
+
+\lilypond{\verb<<<|
+\new PianoStaff <<
+  \new Staff \relative
+  { \time 4/4 \key f \minor
+    <<
+    \new Voice \relative
+    { \voiceOne
+      f'16 af c f g, f' e g af, c f e f c bf af
+    }
+    \new Voice \relative
+    { \voiceTwo
+      f'4 g af f'
+    }
+    >>
+  }
+  \new Staff \relative
+  { \clef bass \key f \minor
+    <<
+    \new Voice \relative
+    { \voiceOne
+      af4 bf c af
+    }
+    \new Voice \relative
+    { \voiceTwo
+      f1
+    }
+    >>
+  }
+>>
+<<<}
+}
+
+\subtree{
+  \title{Fugue}
+
+\lilypond{\verb<<<|
+\new PianoStaff <<
+  \new Staff \relative
+  { \time 4/4 \key f \minor
+    R1 | R1 | R1 | r4 f' \( af g \)
+  }
+  \new Staff \relative
+  { \clef bass \key f \minor
+    r4 c' \( df c | b e f bf, | a af g2 \) |
+    f8 f16 g af8 af16 bf c b, c d ef4
+  }
+>>
+<<<}
+}

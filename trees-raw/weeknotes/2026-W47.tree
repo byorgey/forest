@@ -1,0 +1,41 @@
+\import{swarm-macros}
+
+\title{Weeknotes for 27 November 2026 (week 47)}
+\date{2026-11-30}
+\tag{weeknote}
+
+\put\transclude/numbered{false}
+
+\subtree{
+  \title{Thanksgiving break}
+
+  \p{We didn't travel anywhere for Thanksgiving this year, and ended up not having any guests for Thanksgiving dinner either, so it was pretty chill. Took my 5yo out for a hot chocolate + card games date at my favorite coffee shop:
+
+    \imgasset{Ruth_Blue_Sail.jpg}
+
+  Also went on a hike around a local lake with some family friends, including some rock climbing and exploring interesting parts of the lakebed exposed due to the ongoing drought.  I really don't know what geological process makes the rocks into that pattern!
+
+    \imgasset{rock_climbing.jpg}
+    \imgasset{lakebed.jpg}
+  }
+}
+
+\subtree{
+  \title{Swarm}
+
+  \p{I've finished up the [integrated help system for Swarm](https://github.com/swarm-game/swarm/issues/2504) (though I still have a lot of help \em{content} to write!).  We're now working on putting out a new 0.9 release.  I plan to work on some other minor things, but have started to think about and plan for the next big project: [parallel semantics](https://github.com/swarm-game/swarm/issues/1925) for robots.  Currently, every game tick the robots all execute in sequence; this was simple to implement, but is bad for a number of reasons:
+  \ul{
+    \li{Robots' precise behavior depends on the specific order in which the robots execute, which in practice is in order of their ID number; but the ID number is not something users should need to know about.}
+    \li{If you carefully create a line of robots ordered by ID number, they can conspire to teleport an entity arbitrarily far in a single game tick.}
+    \li{Sequential execution of robots means we cannot easily parallelize robot evaluation, and makes networked play much more difficult.}
+  }
+  The idea, therefore, is to switch to a \em{parallel} semantics, \ie more like a typical cellular automaton: conceptually, all robots execute each step in parallel, looking at the same state of the world, and can decide on at most one "concrete action" to take in that step.  Then, in a separate "resolution phase", we check for conflicts between the actions and update the world appropriately.}
+
+  \p{Of course, there are lots of details to work out but that's the basic idea.  It's not a change that most users will really notice but it will lay the foundation for a lot of nice features in the future.}
+}
+
+\subtree{
+  \title{Piano corner}
+
+  \p{I spent a bunch more time over the past few weeks working on the Bach [French Suite No. 6 in E major (BVW 817)](00R5).  I've also put some time into reviewing/refreshing the [F minor prelude + fugue from the Well-Tempered Clavier (Book I)](00V4).  I think the F minor might be one of my all-time favorite fugues. It has such a weird, chromatic theme, which Bach somehow builds into a complex, epic 4-part fugue.}
+}

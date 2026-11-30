@@ -1,0 +1,7 @@
+\title{Solving [[00UU]] by brute force}
+\date{2026-11-30T15:54:20Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{What would be a brute force algorithm to solve [[00UU]] (or [[00UV]])?  Just list every possible subset of #{V}—there are #{2^V} such subsets—test whether each one is independent (by iterating through every possible pair of vertices), and keep track of the largest.  Naïvely, this takes something like #{\Theta(2^V V^2)}.  We can probably reduce this to #{\Theta(2^V)} if we are clever, and perhaps even something like #{\Theta(2^{V/2})} if we are extremely clever—but astonishingly, we do not know of any fundamentally better algorithms!  All the algorithms we know of have some kind of exponential running time, that is, #{V} shows up in an exponent.}

@@ -1,0 +1,8 @@
+\title{Independent sets in practice}
+\date{2026-11-30T15:50:44Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Remark}
+\p{It's not too hard to think of reasons why people might concretely care about this problem.  For example, imagine that each edge in a graph represents a \em{conflict}.  Perhaps the vertices are tasks and there is an edge between two tasks if they cannot be done at the same time (because they both require the same resource, for example).  Then an independent set represents a set of tasks that can all successfully be done simultaneously, and a maximum independent set is the largest possible such set of tasks.}

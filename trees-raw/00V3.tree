@@ -1,0 +1,8 @@
+\title{Vertex cover}
+\date{2026-11-30T15:59:57Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{An \em{vertex cover} in an undirected graph #{G = (V,E)} is a subset of vertices #{S \subseteq V} such that every edge has at least one endpoint in #{S}.}

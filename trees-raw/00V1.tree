@@ -1,0 +1,16 @@
+\title{The independent set problem}
+\date{2026-11-30T15:59:09Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\transclude{00UR}   % Definition
+\transclude{00US}   % Example
+\transclude{00UT}   % Bigger = harder
+\transclude{00UU}   % IND-SET-OPT
+
+\p{It will also be convenient to reformulate this as a problem with a yes-or-no answer (known as a [decision problem](XXX)):}
+\transclude{00UV}   % IND-SET
+\transclude{00UW}   % IND-SET vs IND-SET-OPT
+\transclude{00UZ}   % IND-SET in practice
+\transclude{00V0}   % Brute force solution
