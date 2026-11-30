@@ -1,0 +1,8 @@
+\title{Clause satisfaction}
+\date{2026-11-30T20:18:45Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{A [truth assignment](00VC) \em{satisfies} a [clause](00VA) #{C} if it causes #{C} to evaluate to true (under the usual [rules of Boolean logic](002V)).}

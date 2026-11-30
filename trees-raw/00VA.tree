@@ -1,0 +1,8 @@
+\title{Clause}
+\date{2026-11-30T20:14:29Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{A \em{clause} is a disjunction of one or more [terms](00V8), #{t_1 \lor \dots \lor t_l}.}

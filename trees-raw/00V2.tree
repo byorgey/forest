@@ -1,11 +1,8 @@
 \title{The vertex cover problem}
 \date{2026-11-30T15:59:32Z}
 \tag{algorithms}
-\tag{draft}
 
 \import{algorithms-macros}
 
 \transclude{00V3}  % Vertex cover definition
-
-% Remark: museum guards
-% VERTEX-COVER problem: smaller = harder.
+\transclude{00V5}  % Museum guards

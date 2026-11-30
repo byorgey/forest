@@ -1,0 +1,8 @@
+\title{Museum guards}
+\date{2026-11-30T19:55:31Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{Intuitively, think of each edge as a straight hallway; then we want to hire some guards to put at the vertices, where each guard can "see" the edges adjacent to their vertex.  A vertex cover is then a set of vertices where we can place guards such that every edge is guarded.  Obviously in this case, it is more difficult to make a \em{small} vertex cover.}

@@ -1,0 +1,19 @@
+\title{Independent set #{\iff} vertex cover}
+\date{2026-11-30T20:03:09Z}
+\tag{algorithms}
+\taxon{Theorem}
+
+\import{algorithms-macros}
+
+\p{For any undirected graph #{G}, #{S \subseteq V} is an [independent set](00UR) if and only if #{\overline{S}} is a [vertex cover](00V3).  (Here #{\overline{S} = V \setminus S} is the [set complement](007S) of #{S}, \ie the set of vertices in #{V} which are \em{not} in #{S}.)}
+
+\proof{
+We must prove both directions of the if and only if.
+\subproof{
+  (#{\Longrightarrow})  Let #{S} be an independent set in #{G}; we must show #{\overline{S}} is a vertex cover.  So pick an arbitrary edge #{e = (u,v) \in E}; by definition we must show that at least one of #{u} or #{v} is in #{\overline{S}}, that is, at least one of #{u} or #{v} is not an element of #{S}.  But since #{S} is an independent set and #{u} and #{v} are connected by an edge, by definition it cannot be the case that both #{u} and #{v} are in #{S}.
+}
+
+\subproof{
+  (#{\Longleftarrow})  Let #{\overline{S}} be a vertex cover in #{G}; we must show #{S} is an independent set.  So pick two vertices #{u, v \in S}; we must show #{u} and #{v} are not adjacent.  But if there were an edge between them it would not be covered by a vertex in #{\overline{S}}, since #{u} and #{v} are both in #{S} (and hence not in #{\overline{S}}).  Since we assumed #{\overline{S}} is a vertex cover, this is impossible.
+}
+}

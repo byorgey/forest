@@ -1,0 +1,8 @@
+\title{Truth assignment}
+\date{2026-11-30T20:17:21Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{A \em{truth assignment} is a [function](009O) #{X \to \{\True,\False\}} assigning a value of true or false to each variable #{x_i}.}

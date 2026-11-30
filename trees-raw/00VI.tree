@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\sc{3-SAT}}
+\date{2026-11-30T20:29:02Z}
+\tag{algorithms}
+\taxon{Problem}
+
+\p{\sc{3-SAT}: Given a collection of clauses #{C_1, \dots, C_k} \em{each containing exactly three variables}, is it [satisfiable](00VF)?}

@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\sc{SAT}}
+\date{2026-11-30T20:28:39Z}
+\tag{algorithms}
+\taxon{Problem}
+
+\p{Satisfiability (\sc{SAT}): Given clauses #{C_1, \dots, C_k} over the variables #{X = \{x_1, \dots, x_n\}}, is the collection of clauses [satisfiable](00VF)?}

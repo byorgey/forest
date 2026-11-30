@@ -1,0 +1,8 @@
+\title{Term}
+\date{2026-11-30T20:12:55Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{A \em{term} is either a variable #{x_i}, or the logical negation of a variable, which we write #{\overline{x_i}} (the negation of #{x_i} is also often written #{\neg x_i}).}

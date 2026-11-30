@@ -1,0 +1,10 @@
+\title{Maximum independent set #{\iff} minimum vertex cover}
+\date{2026-11-30T20:09:45Z}
+\tag{algorithms}
+\taxon{Corollary}
+
+\import{algorithms-macros}
+
+\p{#{S} is a maximum independent set in #{G} if and only if #{\overline{S}} is a minimum vertex cover.}
+
+\proof{Since independent sets and vertex covers come in complementary pairs, a larger independent set means a smaller vertex cover, and vice versa.  Thus maximum independent sets and minimum vertex covers must correspond, since if it were possible to improve either one, the other would improve correspondingly.}

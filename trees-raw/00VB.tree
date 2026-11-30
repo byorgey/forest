@@ -1,0 +1,8 @@
+\title{Clauses}
+\date{2026-11-30T20:14:55Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{For example, #{x_1 \lor \overline{x_3} \lor x_4} is a [clause](00VA). (Note there’s nothing in the definition precluding repeated variables like #{x_1 \lor x_1 \lor x_1 \lor x_3}, but such repetition does not add anything from a logical point of view, so we usually think of the variables as being distinct.)}

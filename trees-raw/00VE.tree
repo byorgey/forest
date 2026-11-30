@@ -1,0 +1,8 @@
+\title{Clause satisfaction}
+\date{2026-11-30T20:20:00Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{For example, #{\{x_1 \mapsto \True, x_2 \mapsto \False, x_3 \mapsto \False, x_4 \mapsto \False \}} [satisfies](00VD) #{x_1 \lor \overline{x_3} \lor x_4}, but #{\{x_1 \mapsto \False, x_2 \mapsto \False, x_3 \mapsto \True, x_4 \mapsto \False \}} does not.  Note that it is always possible to come up with a [satisfying](00VD) [truth assignment](00VC) for any [clause](00VA): just pick one of the [terms](00V8) and make it true.}

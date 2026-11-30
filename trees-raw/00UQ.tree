@@ -1,24 +1,12 @@
 \title{Independent sets and vertex covers}
 \date{2026-11-30T14:32:50Z}
 \tag{algorithms}
-\tag{draft}
 
 \import{algorithms-macros}
 
-\transclude{00UR}   % Definition
-\transclude{00US}   % Example
-\transclude{00UT}   % Bigger = harder
-\transclude{00UU}   % IND-SET-OPT
+\p{Let's start by examining two problems which are important in practice but turn out not to have efficient solutions (as far as we know).}
 
-\p{It will also be convenient to reformulate this as a problem with a yes-or-no answer (known as a [decision problem](XXX)):}
-\transclude{00UV}   % IND-SET
-\transclude{00UW}   % IND-SET vs IND-SET-OPT
-
-% Remark: why do we care?  Conflict avoidance, scheduling.
-% Brute-force algorithm to solve IND-SET/IND-SET-OPT
-% Remark: astonishingly, we do not know of a fundamentally better algorithm!  You can be clever and get it to 2^V or maybe 2^(V/2), but fundamentally all the algorithms we know have a V in an exponent.
-
-% Definition: vertex cover (museum guards)
-% VERTEX-COVER problem: smaller = harder.
-% Theorem: VC <-> ind set.
-% Corollary: max ind set <-> min VC
+\transclude{00V1}  % Independent sets
+\transclude{00V2}  % Vertex covers
+\transclude{00V6}  % IS <-> VC
+\transclude{00V7}  % Max IS <-> Min VC

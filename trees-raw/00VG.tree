@@ -1,0 +1,11 @@
+\title{Satisfiable and unsatisfiable clause sets}
+\date{2026-11-30T20:26:38Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{For example, #{(x_1 \lor \overline{x_2}), (\overline{x_1} \lor \overline{x_3}), (x_2
+\lor \overline{x_3})} is [satisfiable](00VF): just set all #{x_i} to \False. (This is not the only possible satisfying assignment.)}
+\p{On the other hand, as you can verify, #{x_1, (x_3 \lor \overline{x_1}), (\overline{x_3} \lor
+\overline{x_1})} is not satisfiable: there is no way to assign truth values to the #{x_i} which will simultaneously satisfy all the clauses.}
