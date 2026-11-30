@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\sc{IND-SET}}
+\date{2026-11-30T14:46:48Z}
+\tag{algorithms}
+\taxon{Problem}
+
+\p{Given an undirected graph #{G} and a natural number #{k}, does there exist an [independent set](00UR) in #{G} of size #{k} or greater?}

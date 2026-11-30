@@ -1,0 +1,11 @@
+\title{Intractability}
+\date{2026-11-30T14:26:17Z}
+\tag{algorithms}
+\tag{draft}
+
+\import{algorithms-macros}
+
+\transclude{00UP}   % Intro
+\transclude{00UQ}   % IND-SET + VC
+\transclude{00UX}   % Satisfiability
+\transclude{00UY}

@@ -1,0 +1,9 @@
+\title{Introduction to intractability}
+\date{2026-11-30T14:31:24Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{This week we will study the limits of computation, from an algorithmic perspective. What problems can computers solve, and what problems can’t they solve? Which problems can be solved efficiently and which can’t?}
+
+\p{So far this semester, we typically pose some problem, think of a brute force solution, and then learn about some clever way to solve the problem much faster than brute force.  At this point you might think that all problems are like this.  But of course there is a lot of selection bias going on: I have chosen to tell you about problems which have nice solutions!  In fact, there are quite a few problems—real-world problems that people actually care about—which do not (as far as we know) have nice, efficient solutions.}

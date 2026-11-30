@@ -1,0 +1,8 @@
+\title{For independent sets, bigger = harder}
+\date{2026-11-30T14:42:46Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{The empty set #{\varnothing} always counts as an independent set in any graph.  Intuitively, making \em{small} independent sets is easy, but making \em{bigger} ones is more difficult: the more vertices we add, the harder it is to avoid picking a vertex which is adjacent to an existing one.  This leads to the following interesting question.}

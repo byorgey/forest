@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\sc{IND-SET-OPT}}
+\date{2026-11-30T14:43:32Z}
+\tag{algorithms}
+\taxon{Problem}
+
+\p{Given an undirected graph #{G}, what is the \em{maximum} possible size of an [independent set](00UR) in #{G}?}

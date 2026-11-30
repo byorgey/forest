@@ -1,0 +1,17 @@
+\title{Independent sets}
+\date{2026-11-30T14:38:45Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\diagram{400}{*}{\verb<<<|
+import ReductionGraphs
+
+dia = frame 0.3 . hsep 2 $
+  [ drawGraph (text . show) exampleGraph1
+  , drawGraph (text . (:[])) exampleGraph2
+  ]
+<<<}
+
+\p{For example, #{\{1,4\}}, #{\{3,5\}}, #{\varnothing}, and #{\{1,4,5,6\}} are all independent sets in the graph above on the left.  #{\{b,d,f\}} is an example of an independent set in the right-hand graph.}

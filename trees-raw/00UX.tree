@@ -1,0 +1,19 @@
+\title{Satisfiability}
+\date{2026-11-30T14:57:42Z}
+\tag{algorithms}
+\tag{draft}
+
+\import{algorithms-macros}
+
+% Defn: term
+% Example terms
+% Defn: clause
+% Example clauses
+% Defn: truth assignment.
+% Example truth assignment.
+% Defn: Satisfies clause.  Satisfies collection of clauses.
+% Examples.
+% Problem: SAT
+% Brute force for SAT
+% Problem: 3-SAT
+% Remark.  3-SAT vs SAT.
