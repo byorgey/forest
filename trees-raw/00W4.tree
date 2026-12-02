@@ -1,0 +1,7 @@
+\date{2026-12-02T15:52:38Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{We now understand the technical definition of the famous [P vs NP problem](00W3); but what is not yet obvious is \em{why this problem is interesting}.  To understand that, we must first build up some machinery around the idea of \em{reducing} one problem to another.}

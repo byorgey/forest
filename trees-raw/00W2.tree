@@ -1,0 +1,10 @@
+\import{algorithms-macros}
+
+\title{#{\Poly \subseteq \NPoly}}
+\date{2026-12-02T15:36:06Z}
+\tag{algorithms}
+
+\taxon{Theorem}
+
+\proof{
+Given a [decision problem](00VL) which can be solved in [polynomial time](00VO), we can construct a [polynomial-time certifier](00VV) #{B} which simply ignores the certificate and runs the polynomial-time algorithm to solve the problem.}

@@ -7,7 +7,8 @@
 
 % Motivation: what does it mean for one problem to be "harder than" another?
 % Picture.  Solving one problem with black box for another.
-% Examples: bipartite matching -> max flow.  SAT <-> 3-SAT.  IND-SET <-> VC.
 % Defn: A reducible to B, A <= B
+% Definition: poly-time reduction.
+% Examples: bipartite matching -> max flow.  SAT <-> 3-SAT.  IND-SET <-> VC.
 
 % Claim: 3-SAT <= IND-SET

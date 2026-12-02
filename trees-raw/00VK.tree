@@ -3,9 +3,9 @@
 \title{\Poly and \NPoly}
 \date{2026-12-02T14:03:37Z}
 \tag{algorithms}
-\tag{draft}
 
 \transclude{00VM}  % Motivation
 \transclude{00VN}  % Def'n: solve
 \transclude{00VS}  % P
 \transclude{00VT}  % NP
+\transclude{00W1}  % P vs NP

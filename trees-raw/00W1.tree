@@ -1,0 +1,11 @@
+\import{algorithms-macros}
+
+\title{\Poly vs \NPoly}
+\date{2026-12-02T15:35:51Z}
+\tag{algorithms}
+
+\p{What is the relationship between \Poly and \NPoly? We can first observe that:}
+
+\transclude{00W2}  % P \subseteq NP
+\transclude{00W3}  % Does P = NP?
+\transclude{00W4}  % Remark: why is this interesting?

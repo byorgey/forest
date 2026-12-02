@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{Does #{\Poly = \NPoly}?}
+\date{2026-12-02T15:38:34Z}
+\tag{algorithms}
+\taxon{Question}
+
+\p{The question of whether #{\Poly = \NPoly} is literally worth $1 million (it is one of the seven “Millenium Prize Problems” published by the Clay Mathematics Institute). It seems too good to be true, and most believe the answer is no. But this seems extremely difficult to prove.}
