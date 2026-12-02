@@ -1,0 +1,8 @@
+\title{Polynomial time}
+\date{2026-12-02T14:18:16Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{If there is a polynomial #{p(n)} such that #{A(s)} always terminates in at most #{p(|s|)} steps, we say #{A} is a \em{polynomial-time} algorithm.}

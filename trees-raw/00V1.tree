@@ -9,7 +9,8 @@
 \transclude{00UT}   % Bigger = harder
 \transclude{00UU}   % IND-SET-OPT
 
-\p{It will also be convenient to reformulate this as a problem with a yes-or-no answer (known as a [decision problem](XXX)):}
+\p{It will also be convenient to reformulate this as a problem with a yes-or-no answer, called a \em{decision problem}.}
+\transclude{00VL}   % Decision problem
 \transclude{00UV}   % IND-SET
 \transclude{00UW}   % IND-SET vs IND-SET-OPT
 \transclude{00UZ}   % IND-SET in practice

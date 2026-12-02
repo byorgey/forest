@@ -1,0 +1,10 @@
+\import{algorithms-macros}
+
+\title{The class \Poly}
+\date{2026-12-02T14:37:40Z}
+\tag{algorithms}
+
+\transclude{00VO}  % Poly time
+\transclude{00VP}  % P
+\transclude{00VR}  % P is problems
+\transclude{00VQ}  % Why P?

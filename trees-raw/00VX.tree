@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\NPoly}
+\date{2026-12-02T14:50:36Z}
+\tag{algorithms}
+
+\taxon{Definition}
+\p{\NPoly is defined as the set of all [decision problems](00VL) which have a [polynomial-time certifier](00VW).}

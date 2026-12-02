@@ -1,0 +1,10 @@
+\title{Solve}
+\date{2026-12-02T14:15:52Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{An algorithm #{A} \em{solves} a [decision problem](00VL) #{D} if for all binary strings #{s}, #{A(s) = \True} iff #{s \in D}. (Remember that we are [identifying decision problems with the set of inputs for which the answer is \True](00VM).)}
+
+\p{(Really, to be completely formal, we would need to identify an “algorithm” with some concrete model of computation, typically a Turing machine; but we will leave that level of formality to a Theory of Computation course.)}

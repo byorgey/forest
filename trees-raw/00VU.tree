@@ -1,0 +1,7 @@
+\title{Motivation}
+\date{2026-12-02T14:40:31Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{Now let’s formally define what it means to be able to \em{verify} the solution to a decision problem. The idea is that we need some sort of extra information to verify a positive answer to a decision problem. For example, given some large graph, if someone were to claim that there was an [independent set](00UR) of size #{\geq 20}, you would challenge them to prove it to you \em{by showing you the independent set}. Given an actual set of vertices, it would be easy for you to check that the set has size #{\geq 20} and also that no two vertices in the set have an edge between them. Conversely, if there is no independent set of that size, then no one is going to be able to fool you by giving you some weird set of vertices. The extra information required to verify a solution is called a \em{certificate}.}

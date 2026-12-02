@@ -8,4 +8,5 @@
 \transclude{00UP}   % Intro
 \transclude{00UQ}   % IND-SET + VC
 \transclude{00UX}   % Satisfiability
+\transclude{00VK}   % P and NP
 \transclude{00UY}   % Problem reduction

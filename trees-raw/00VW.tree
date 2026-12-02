@@ -1,0 +1,8 @@
+\title{Polnomial-time certifier for [[00UV]]}
+\date{2026-12-02T14:48:51Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{For example, again thinking about [[00UV]], #{s} is of course a description of a graph #{G} and a number #{k}; a certificate #{t} is simply a list of vertices #{S}; the algorithm #{B} checks whether #{|S| \geq k} and whether each pair of vertices in #{S} is not connected by an edge in #{G}.  This takes something like #{\Theta(|S|^2)} time which is clearly polynomial in the size of the graph, since #{|S| \leq |V|}.}

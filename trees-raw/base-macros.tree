@@ -82,6 +82,9 @@
 
 \def\lcm{#{\mathrm{lcm}}}
 
+\def\Poly{#{\mathcal{P}}}
+\def\NPoly{#{\mathcal{NP}}}
+
 \def\advanced{[★](advanced)}
 
 \def\proof[body]{

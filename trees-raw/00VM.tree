@@ -1,0 +1,10 @@
+\title{Motivation}
+\date{2026-12-02T14:13:35Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{Often, problems which seem hard to \em{solve} can nonetheless be easy to \em{verify} if we are handed a (potential) solution. For example, consider the [[00UV]] problem. We don’t yet know how hard it is to solve, but if someone hands you a set which they claim is an independent set of size #{\leq k}, it is easy to verify whether it has the desired size and is, in fact, an independent set—just check each pair of vertices in the set to see whether they are connected by an edge. [[00VI]] is similar: if someone hands you a variable assignment, all you have to do is plug it in and evaluate the clauses to see whether they are all satisfied.}
+
+\p{Let’s be a bit more formal. We will suppose that the input to a problem is encoded as a binary string #{s}. Formally, the “size” of the input will now be the number of bits, #{n = |s|}. We will also identify a decision problem #{D} with the set of all inputs #{s} for which the answer should be “yes”. The problem then boils down to deciding whether a given bitstring #{s} is contained in #{D} or not. (This is another reason why studying decision problems is particularly nice.)}
+

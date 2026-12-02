@@ -1,0 +1,10 @@
+\import{algorithms-macros}
+
+\title{\NPoly = nondeterminism}
+\date{2026-12-02T14:58:24Z}
+\tag{algorithms}
+
+\taxon{Remark}
+\p{#{\NPoly} stands for “nondeterministic polynomial time”. The idea is that if we could make nondeterministic choices (\ie choose multiple things at once and try them in parallel), we could solve any #{\NPoly} problem in polynomial time: just nondeterministically make all possible choices for the certificate #{t} and check them all at the same time.}
+
+

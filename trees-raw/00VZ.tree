@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\NPoly problems so far}
+\date{2026-12-02T14:57:17Z}
+\tag{algorithms}
+\taxon{Example}
+
+\p{For example, [[00VI]], [[00VY]], and [[00UV]] are all in \NPoly according to our [discussion above](00VM).}

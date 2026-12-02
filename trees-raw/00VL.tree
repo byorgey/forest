@@ -1,0 +1,8 @@
+\title{Decision problem}
+\date{2026-12-02T14:08:12Z}
+\tag{algorithms}
+\taxon{Definition}
+
+\import{algorithms-macros}
+
+\p{A \em{decision problem} is a problem which, for any input, expects a yes-or-no answer.}

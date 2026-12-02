@@ -1,0 +1,12 @@
+\import{algorithms-macros}
+
+\title{The class \NPoly}
+\date{2026-12-02T14:38:41Z}
+\tag{algorithms}
+
+\transclude{00VU}  % Motivation
+\transclude{00VV}  % Poly-time certifier
+\transclude{00VW}  % Ex: poly-time certifier for IND-SET
+\transclude{00VX}  % Def: NP
+\transclude{00VZ}  % Examples so far
+\transclude{00W0}  % NP = nondeterminism

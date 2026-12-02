@@ -6,3 +6,5 @@
 \import{algorithms-macros}
 
 \p{If we had an algorithm to solve [[00UU]], we could obviously use it to solve [[00UV]]: given #{G} and #{k}, we ask our [[00UU]] algorithm for the size of the largest independent set and then check whether it is greater than or equal to #{k}.  Conversely, and slightly less obviously, if we had an algorithm to solve [[00UV]], we could use it to solve [[00UU]] with only an extra factor of #{\Theta(\lg V)}: just use binary search to repeatedly ask the [[00UV]] algorithm about different sizes until "zeroing in" on the unique maximum size.}
+
+\p{Something similar often happens with many problems: there is an "optimization version" which returns a \em{best} answer, and there is also a "decision version" which takes an extra parameter and decides whether the best answer is better than the given parameter or not.  Since decision problems are simpler, and we can usually solve the optimization problem by doing binary search with the decision problem, we sometimes restrict ourselves to considering only decision problems.}

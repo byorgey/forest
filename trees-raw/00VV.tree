@@ -1,0 +1,15 @@
+\title{Polynomial-time certifier}
+\date{2026-12-02T14:43:14Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{An algorithm #{B} is a \em{polynomial-time certifier} for a decision problem #{D} if:
+\ul{
+  \li{#{B} is a polynomial-time algorithm taking some inputs #{s} and #{t}}
+  \li{There is a polynomial #{p} such that for all bitstrings #{s}, we have #{s \in D} if and only if there is some bitstring #{t} (called a \em{certificate}) with #{|t| \leq p(|s|)} and #{B(s,t) = \True}.}
+}
+}
+
+\p{In other words, #{s \in D} if and only if there is a (not too big) certificate “proving” it, which can be efficiently checked. That is, if the answer for the input #{s} is supposed to be \True, then there is a certificate #{t} that proves it: the certifier algorithm #{B}, when run on #{s} and #{t}, will return #{\True}. Conversely, if #{s \notin D}, there is no #{t} that works: #{B} will never return #{\True} for a certificate #{t} unless #{s} really is in #{D}.}

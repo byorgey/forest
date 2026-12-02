@@ -6,3 +6,4 @@
 
 \transclude{00V3}  % Vertex cover definition
 \transclude{00V5}  % Museum guards
+\transclude{00VY}  % Vertex cover problem

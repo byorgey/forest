@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\Poly}
+\date{2026-12-02T14:19:04Z}
+\tag{algorithms}
+
+\taxon{Definition}
+\p{We define #{\Poly} as the set of [decision problems](00VL) #{D} [solvable](00VN) in [polynomial time](00VO). That is, #{D \in \Poly} if there exists some polynomial-time algorithm #{A} which solves #{D}.}

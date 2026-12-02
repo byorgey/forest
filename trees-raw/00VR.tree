@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{\Poly is \em{problems}}
+\date{2026-12-02T14:31:55Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\p{Note that \Poly is a set of \em{problems}, not a set of algorithms; it is the set of all problems which \em{can be} solved by some polynomial-time algorithm.  For example, it does not make sense to say that [Dijkstra's Algorithm](00O4) is in \Poly; but it does make sense to say that the \sf{SHORTEST}-\sf{PATH} problem is in \Poly, since it can be solved by Dijkstra's Algorithm (which, as we know, is a polynomial-time algorithm).}
