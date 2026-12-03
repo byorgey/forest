@@ -1,0 +1,17 @@
+\import{algorithms-macros}
+
+\title{[NP2] \sf{Resource Reservation} (4 pts)}
+\date{2026-12-02T23:37:00Z}
+\tag{algorithms}
+
+\p{Suppose you’re consulting for a group that manages a high-performance real-time system in which asynchronous processes make use of shared resources. Thus the system has a set of #{n} \em{processes} and a set of #{m} \em{resources}. Each process specifies a set of resources that it requests to use. Each resource might be requested by many processes; but it can only be used by a single process. Your job is to allocate resources to processes that request them. If a process is allocated all the resources it requests, then it is \em{active}; otherwise it is \em{blocked}. You want to perform the allocation so that as many processes as possible are active. Thus we phrase the \sf{Resource Reservation} problem as follows: Given a set of processes and resources, the set of requested resources for each process, and a number #{k}, is it possible to allocate resources to processes so that at least #{k} processes will be active?}
+
+\p{Consider the following list of problems. For each problem either give a polynomial-time algorithm or prove that the problem is NP-complete.
+
+\ol{
+  \li{The general \sf{Resource Reservation} problem defined above. \hint{Show [[00UV]] #{\leq_P} \sf{Resource Reservation}.}}
+  \li{The special case of the problem when #{k = 2}.}
+  \li{The special case of the problem when there are two types of resources—say, people and equipment—and each process requires at most one resource of each type. (In other words, each process requires at most one specific person and one specific piece of equipment.)}
+  \li{The special case of the problem when each resource is requested by at most two processes.}
+}
+}

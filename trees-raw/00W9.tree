@@ -1,0 +1,14 @@
+\import{algorithms-macros}
+
+\title{[NP4] \sc{HITTING-SET} (3 pts)}
+\date{2026-12-03T19:58:18Z}
+\tag{algorithms}
+
+\p{Consider a set #{A = \{a_1, \dots, a_n\}} and a collection #{B_1,
+  B_2, \dots, B_m} of subsets of #{A} (\ie, #{B_i \subseteq A} for each #{i}).}
+\p{We say that a set #{H \subseteq A} is a \em{hitting set} for the collection #{B_1, B_2, \dots, B_m} if #{H} contains at least one element from each #{B_i}—that is, if #{H \cap B_i} is not empty for each #{i} (so #{H} “hits” all the sets #{B_i}).}
+
+\transclude{00WA}
+
+\p{Prove that \sc{HITTING-SET} is NP-complete.}
+\hint{Try proving a polynomial-time reduction from [[00VY]].}

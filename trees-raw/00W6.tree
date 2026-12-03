@@ -1,0 +1,9 @@
+\import{algorithms-macros}
+
+\title{[NP1] \sc{IND-SET-FIND} (3 pts)}
+\date{2026-12-02T23:35:23Z}
+\tag{algorithms}
+
+\p{In class we argued why [[00UU]] #{\leq_P} [[00UV]]: we can do binary search, calling a black box to solve [[00UV]] only #{\Theta(\lg n)} times, to zero in on the maximum size of an independent set.}
+
+\p{Consider the variant problem \sc{IND-SET-FIND}, which, given a graph #{G} as input, returns as output an actual subset of vertices of #{G} which are a maximum-size independent set.  Prove that \sc{IND-SET-FIND} #{\leq_P} [[00UU]].}

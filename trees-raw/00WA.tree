@@ -1,0 +1,9 @@
+\date{2026-12-03T20:00:32Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\title{\sc{HITTING-SET}}
+\taxon{Problem}
+
+\p{We now define the \sc{HITTING-SET} problem as follows. We are given a set #{A = \{a_1, \dots, a_n\}}, a collection #{B_1, B_2, \dots, B_m} of subsets of #{A}, and a number #{k}. We are asked: Is there a hitting set #{H \subseteq A} for #{B_1, B_2, \dots, B_m} whose size is at most #{k}?}

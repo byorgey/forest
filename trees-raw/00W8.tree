@@ -1,0 +1,7 @@
+\title{[NP3] Subset sum (1 pt)}
+\date{2026-12-03T00:43:42Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{The \sf{Subset Sum} problem asks, given as inputs a set of integers #{\{x_1, \dots, x_n\}} and a target sum #{S}, is there a subset of the #{x_i} whose sum is exactly #{S}? It turns out that this problem is NP-complete. On an activity in class, you actually wrote a dynamic programming algorithm to solve this problem. Explain why you do not win $1 million.}

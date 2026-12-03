@@ -1,0 +1,13 @@
+\title{[NP5] Monotone Satisfiability with Few True Variables (3 pts)}
+\date{2026-12-03T20:03:21Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{Consider an instance of the [[00VH]] problem, specified by clauses #{C_1, \dots,
+C_k} over a set of Boolean variables #{x_1, \dots, x_n}. We say that the instance is \em{monotone} if each term in each clause consists of a nonnegated variable; that is, each term is equal to #{x_i}, for some #{i}, rather than #{\overline{x_i}}. Monotone instances of \sc{SAT} are very easy to solve: they are always satisfiable, by setting each variable equal to #{1}.}
+\p{For example, suppose we have the three clauses ##{(x_1 \lor x_2),
+(x_1 \lor x_3), (x_2 \lor x_3).} This is monotone, and indeed the assignment that sets all three variables to #{1} satisfies all the clauses. But we can observe that this is not the only satisfying assignment: we could also have set #{x_1} and #{x_2} to #{1}, and #{x_3} to #{0}. Indeed, for any monotone instance, it is natural to ask how \em{few} variables we must set to #{1} in order to satisfy it.}
+\p{Given a monotone instance of \sc{SAT}, together with a number #{k}, the \em{Monotone Satisfiability with Few True Variables} (\sc{MSFTV}) problem asks: is there a satisfying assignment for the instance in which at most #{k} variables are set to #{1}? Prove that this problem is NP-complete.}
+
+\hint{Try reducing from [[00WA]].}

@@ -1,0 +1,87 @@
+\title{NP-completeness problems}
+\date{2026-12-02T23:23:37Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\transclude{00W6}  % IND-SET-FIND
+\transclude{00W7}  % Resource reservation
+\transclude{00W8}  % Subset sum
+\transclude{00W9}  % Hitting set
+\transclude{00WB}  % MSFTV
+
+%   A \term{dominating set} for an undirected graph $G = (V,E)$ is a
+%   subset of the vertices $D \subseteq V$ such that for every vertex
+%   $v \in V$, either $v \in D$, or $v$ is adjacent to at least one
+%   member of $D$.
+
+%   For example, the marked black vertices form a dominating set in the
+%   graph at the top of Figure~\ref{fig:dominating}; every other vertex is
+%   adjacent to at least one of the marked vertices.  On the other hand,
+%   the marked vertices in the bottom graph do not form a dominating
+%   set, since the lower-right vertex is not adjacent to any marked
+%   vertex.
+%   \begin{marginfigure}[-0.5in]
+%     \centering
+%     \begin{diagram}[width=80]
+%       import Graph
+%       dia = (vsep 1.5
+%         [ drawGraph domExample
+%         , drawGraph nonDomExample
+%         ]
+%         === strutY 1) ||| strutX 1
+%     \end{diagram}
+%     \caption{Examples of dominating and non-dominating sets}
+%     \label{fig:dominating}
+%   \end{marginfigure}
+
+%   The \textsc{Dominating Set} problem asks, given a graph $G$ and a
+%   positive integer $k$, does $G$ have a dominating set of size
+%   $\leq k$?  Prove that \textsc{Dominating Set} is NP-complete.
+
+
+
+%   An undirected graph $G = (V,E)$ is \emph{$3$-colorable} if every
+%   vertex can be assigned one of three colors such that no two adjacent
+%   vertices have the same color.  For example, the graph on the left in
+%   Figure~\ref{fig:colorable} is $3$-colorable: you can check that only
+%   three different colors are used for the vertices, and no two
+%   adjacent vertices have the same color.  On the other hand, the graph
+%   on the right is not $3$-colorable; there is no way to ensure that
+%   every pair of adjacent vertices has different colors if we are only
+%   allowed to use $3$ colors (in fact, for this graph $5$ colors would be
+%   necessary).
+
+%     \begin{marginfigure}
+%     \centering
+%     \begin{diagram}[width=100]
+%       import Graph
+
+%       dia = hsep 2
+%         [ drawGraph (cycleGraph 5 # recolor ([orange, black, orange, black, white] !!))
+%         , drawGraph (completeGraph 5)
+%         ]
+%         # frame 0.5
+%     \end{diagram}
+%     \caption{Examples of $3$-colorable and non-$3$-colorable graphs}
+%     \label{fig:colorable}
+%   \end{marginfigure}
+
+%   For your birthday, your fairy godmother has given you a strange
+%   gift: a mysterious black box with a slot on one end and two lights
+%   on top, one green and one red.  When you put a drawing of an
+%   undirected graph into the slot, one of the two lights comes on:
+%   green if the graph is $3$-colorable, and red if it
+%   isn't.\footnote{Your fairy godmother didn't actually tell you this;
+%     how you figured it out is an exciting tale of adventure, involving
+%     a circumnavigation of the globe, a talking unicorn named Charles,
+%     and a list of all the real numbers, but unfortunately the tale is
+%     too long to fit on this exam.}
+%   Curiously, a light always comes on right away, no matter how
+%   many vertices and edges the input graph has.
+
+%   Describe a polynomial-time algorithm, making use of your magic box,
+%   which takes a graph $G$ as input and either constructs a valid
+%   $3$-coloring for $G$, or correctly reports that $G$ is not
+%   $3$-colorable.
+
