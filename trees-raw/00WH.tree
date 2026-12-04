@@ -1,0 +1,11 @@
+\import{algorithms-macros}
+
+\title{#{\NPoly}-hardness}
+\date{2026-12-03T22:57:36Z}
+\tag{algorithms}
+
+\transclude{00WI}  % NP-hard
+\transclude{00WJ}  % Intuition
+\transclude{00WR}  % Chaining NP-hardness
+
+

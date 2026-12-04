@@ -1,0 +1,8 @@
+\title{Polynomial-time reducibility}
+\date{2026-12-03T21:48:43Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Definition}
+\p{If #{A \leq B} and the translation functions #{f} and #{g} take polynomial time to compute, and the reduction makes only a polynomial number of subroutine calls to #{B}, then we say that #{A} is \em{polynomial-time reducible} to #{B}, and write ##{A \leq_P B.}}

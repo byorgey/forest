@@ -1,0 +1,9 @@
+\date{2026-12-04T14:52:27Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{This is amazing. Just by looking at the definitions it wasn’t at all clear whether we would be able to find a \em{single} problem which was #{\NPoly}-complete, and now we have found five. In fact, it turns out that we currently know of \em{hundreds} of “natural” problems which are #{\NPoly}-complete.  Richard Karp got this all started with his [1979 paper proving 21 different #{\NPoly}-hard problems](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/karp.pdf).}
+
+\p{So, the “reason” [[00X0]] is #{\NPoly}-hard is that we can use it to model arbitrary computation, by essentially building a little computer. But think about what this transitive chain of reductions is then showing us: we can take a circuit modelling a computer and reduce it to a \sc{3-SAT} instance which models the same computer. But we can then in turn take that \sc{3-SAT} instance modelling a computer and reduce it to a graph, such that finding an independent set of a certain size in the graph models the same computation! Computation is sneaky like that; you end up finding it in places you would not expect. Who would have guessed that finding independent sets in a graph turns out to be equivalent to doing arbitrary computation? But in some sense #{\NPoly}-complete problems are like this, and this gives us some intuition as to why they are so hard to analyze: because you can smuggle arbitrary computation into them!}

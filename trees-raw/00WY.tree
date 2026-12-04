@@ -1,0 +1,10 @@
+\import{algorithms-macros}
+
+\title{The first #{\NPoly}-complete problem}
+\date{2026-12-04T14:11:12Z}
+\tag{algorithms}
+
+\transclude{00WZ}  % Boolean circuit
+\transclude{00X2}  % Remark
+\transclude{00X0}  % CIRCUIT-SAT
+\transclude{00X1}  % Cook, Levin 1971

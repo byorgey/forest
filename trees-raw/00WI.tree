@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{#{\NPoly}-hard}
+\date{2026-12-03T23:00:37Z}
+\tag{algorithms}
+
+\taxon{Definition}
+\p{A decision problem #{X} is \em{#{\NPoly}-hard} if for all #{D \in \NPoly}, #{D \leq_P X}.}

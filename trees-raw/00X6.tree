@@ -1,0 +1,7 @@
+\import{algorithms-macros}
+
+\title{Super Mario Bros is #{\NPoly}-hard}
+\date{2026-12-04T14:55:38Z}
+\tag{algorithms}
+
+\p{See [this 2012 paper by Aloupis \em{et al.}](https://arxiv.org/abs/1203.1895) showing that Super Mario Bros (and a bunch of other classic video games) are #{\NPoly}-hard, in the sense that it is hard to decide whether a given level can be beaten or not.  The proof is by reduction from [[00VI]].}

@@ -1,0 +1,8 @@
+\title{Bipartite matching #{\leq_P} max flow}
+\date{2026-12-03T21:51:44Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{As we saw earlier in the semester, [finding bipartite matchings is poly-time reducible to max flow](00TP).  The "translation functions" only take an amount of time which is linear (hence polynomial) in the size of the input graph.}

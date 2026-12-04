@@ -1,0 +1,12 @@
+\date{2026-12-03T23:07:28Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Remark}
+\p{It is not too hard to extend the [above lemma and proof](00WL) in a couple ways:
+\ul{
+  \li{If #{A} and #{B} are not decision problems then we must also take into account the time needed to run the output conversion.}
+  \li{We can also take into account the case where #{B} is called a polynomial number of times as a subroutine—it essentially involves multiplying by another polynomial, though to do it formally one has to be a bit more careful to state that we have not just a single input conversion function but many, which are all bounded by some polynomial runtime.}
+}
+}

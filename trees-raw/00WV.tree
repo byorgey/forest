@@ -1,0 +1,13 @@
+\import{algorithms-macros}
+
+\title{#{\NPoly}-completeness and \Poly vs \NPoly}
+\date{2026-12-04T12:41:36Z}
+\tag{algorithms}
+
+\taxon{Proposition}
+\p{If a decision problem #{X} is #{\NPoly}-complete, then #{X} is solvable in polynomial time if and only if #{\Poly = \NPoly}.}
+
+\proof{
+\p{(#{\Longrightarrow}) If #{X} is solvable in polynomial time, then by [a previous lemma](00WL), any #{Y} with #{Y \leq_P X} is also solvable in polynomial time. But if #{X} is #{\NPoly}-complete then [by definition](00WS) it is #{\NPoly}-hard, meaning that every problem in #{\NPoly} is reducible to #{X} and hence solvable in polynomial time.}
+\p{(#{\Longleftarrow}) If #{X} is #{\NPoly}-complete then [by definition](00WS) #{X \in \NPoly}, so if #{\Poly = \NPoly} then #{X \in \Poly}.}
+}

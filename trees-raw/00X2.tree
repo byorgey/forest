@@ -1,0 +1,7 @@
+\date{2026-12-04T14:17:18Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{Given a [truth assignment](00VC) for the variables labelling the inputs, we think of a [[00WZ]] as resulting in a \True / \False value in the obvious way: each edge corresponds to a wire which carries a single \True / \False value to the input of the next logic gate. Boolean circuits come with a natural decision problem.}

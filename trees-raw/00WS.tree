@@ -1,0 +1,9 @@
+\import{algorithms-macros}
+
+\title{#{\NPoly}-complete}
+\date{2026-12-04T12:37:20Z}
+\tag{algorithms}
+
+\taxon{Definition}
+\p{A decision problem #{X} is \em{#{\NPoly}-complete} if both #{X \in
+  \NPoly} and #{X} is [[00WI]].}

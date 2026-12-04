@@ -1,0 +1,23 @@
+\import{algorithms-macros}
+
+\title{#{\NPoly}-completeness}
+\date{2026-12-04T12:39:39Z}
+\tag{algorithms}
+\tag{draft}
+
+\transclude{00WS}  % NP-complete
+\transclude{00WU}  % Remarks on how crazy this is
+\transclude{00WV}  % NP-complete + P vs NP
+\transclude{00WW}  % $1 million
+\transclude{00WX}  % Good luck.
+\transclude{00WY}  % First NP-complete problem!
+
+\p{Now that we know there is one #{\NPoly}-hard problem, finding others is a lot simpler!}
+
+\transclude{00X3}  % 3-SAT is NP-complete
+\transclude{00X4}  % SAT, IS, VS are all NP-complete
+\transclude{00X5}  % Remarks: sneaking computation into things!
+
+% Travelling salesman is NP-complete.
+
+\transclude{00X6}

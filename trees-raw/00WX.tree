@@ -1,0 +1,7 @@
+\date{2026-12-04T13:15:42Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{Good luck. Note that this is not just theoretical; it turns out that there are a great many #{\NPoly}-complete problems that people actually care about on a practical level. So lots of smart people have been trying hard for a long time to develop good algorithms to solve them, but no one has ever come up with any polynomial-time algorithms for any of them.}

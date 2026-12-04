@@ -1,0 +1,13 @@
+\import{algorithms-macros}
+
+\title{Chaining #{\NPoly}-hardness}
+\date{2026-12-04T12:35:48Z}
+\tag{algorithms}
+
+\taxon{Lemma}
+\p{If #{X} is #{\NPoly}-hard and #{X \leq_P Y} then #{Y} is #{\NPoly}-hard.}
+
+\proof{Transitivity of #{\leq_P}.}
+
+\p{So, if we can find just \em{one} #{\NPoly}-hard problem, we can potentially use this lemma to find others.}
+

@@ -20,7 +20,7 @@
 \p{Given these definitions, we can state the following problems:}
 \transclude{00VH}  % SAT
 
-\p{Here is another variant of \sc{SAT} which seems like it might be easier:}
+\p{Here is another variant of \sc{SAT} which seems like it might be easier (though as we will see, it is not):}
 \transclude{00VI}  % 3-SAT
 
 \transclude{00VJ}  % SAT by brute force

@@ -1,0 +1,20 @@
+\import{algorithms-macros}
+
+\title{\sc{CIRCUIT-SAT} is #{\NPoly}-complete}
+\date{2026-12-04T14:15:28Z}
+\tag{algorithms}
+
+\taxon{Theorem}
+
+\p{Around 1971, [Stephen Cook](https://theory.stanford.edu/~trevisan/cs172-07/cook.pdf) and Leonid Levin independently proved that #{\NPoly}-complete problems exist, although their proofs were a bit different than the one presented here.}
+
+\proof{
+\p{First, it is easy to see that [[00X0]] #{\in \NPoly}: a certificate is a truth assignment; to verify it in polynomial time we can just run the circuit and check that it outputs \True.}
+
+\p{Now we must show [[00X0]] is #{\NPoly}-hard. Suppose #{X \in \NPoly},
+\ie #{X} has a [polynomial-time certifier](00VV) #{B}.
+We must show #{X \leq_P} \sc{CIRCUIT-SAT}.
+}
+
+\p{Since #{B} is an algorithm, it can be encoded as a [boolean circuit](00WZ) (proof: computers exist, and any boolean function can be encoded using #{\land}, #{\lor}, #{\neg}). Well, except for one problem: our boolean circuits have no loops. But we can circumvent that by simply “unrolling” any loops, by making a whole bunch of copies of a circuit that computes a single step. If the algorithm only runs for a polynomial amount of time then we need at most a polynomial number of copies to make this work. So, intuitively, we can build a polynomial-sized boolean circuit that simulates the algorithm #{B}. Given an input #{s}, we fix the inputs corresponding to #{s}, and leave as variables the inputs corresponding to #{t}. Now we ask whether the resulting circuit is satisfiable. If it is, that means there is some #{t} such that #{B(s,t) = \True}, that is, #{s \in X}. If it is not satisfiable, then there is no such #{t}, so #{s \notin X}. Hence #{X \leq_P} \sc{CIRCUIT-SAT}.}
+}

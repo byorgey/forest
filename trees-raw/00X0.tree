@@ -1,0 +1,9 @@
+\import{algorithms-macros}
+
+\title{\sc{CIRCUIT-SAT}}
+\date{2026-12-04T14:14:20Z}
+\tag{algorithms}
+\taxon{Problem}
+
+\p{Given a boolean circuit, is there an assignment of the input
+  variables such that the circuit outputs \True?}

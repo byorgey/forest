@@ -1,0 +1,21 @@
+\title{Poly-time reducibility}
+\date{2026-12-03T23:02:41Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{We also typically care about how long the reduction takes.}
+
+\transclude{00WD}  % Poly-time reducibility
+
+\transclude{00WE}  % Example: bipartite matching -> max flow.
+\transclude{00WF}  % Example: IS <-> VC
+\transclude{00WG}  % Example: 3-SAT <= SAT
+
+\transclude{00WL}  % Lemma: poly-time reducibility preserves poly-time solvable
+\transclude{00WM}  % Remark: generalizing
+\transclude{00WN}  % Cor: not poly-time solvable
+\transclude{00WO}  % Rem: "at least as hard as"
+\transclude{00WP}  % Lem: <=P refl and trans
+
+\transclude{00WQ}  % 3-SAT <= IS

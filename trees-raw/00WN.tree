@@ -1,0 +1,7 @@
+\date{2026-12-03T23:08:14Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Corollary}
+\p{Suppose #{A \leq_P B}. If #{A} is not solvable in polynomial time, then neither is #{B}.}

@@ -1,14 +1,11 @@
-\title{Problem reduction}
+\import{algorithms-macros}
+
+\title{Reducibility and #{\NPoly}-completeness}
 \date{2026-11-30T15:01:09Z}
 \tag{algorithms}
 \tag{draft}
 
-\import{algorithms-macros}
-
-% Motivation: what does it mean for one problem to be "harder than" another?
-% Picture.  Solving one problem with black box for another.
-% Defn: A reducible to B, A <= B
-% Definition: poly-time reduction.
-% Examples: bipartite matching -> max flow.  SAT <-> 3-SAT.  IND-SET <-> VC.
-
-% Claim: 3-SAT <= IND-SET
+\transclude{00WC}  % Reducibility
+\transclude{00WK}  % Poly-time reducibility
+\transclude{00WH}  % NP-hardness
+\transclude{00WT}  % NP-completeness

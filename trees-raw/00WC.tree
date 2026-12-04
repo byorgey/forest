@@ -1,0 +1,48 @@
+\title{Reducibility}
+\date{2026-12-03T21:47:19Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\p{Suppose we have an algorithm to solve problem #{B}, which we can think of as a black box that takes some inputs describing a problem instance and yields an appropriate output:
+
+\diagram{300}{*}{\verb<<<|
+  dia = hcat
+    [ inout
+    , text "B" <> rect 3 2
+    , inout
+    ]
+    where
+      inout = arrowV' (with & headLength .~ local 0.3) (2 *^ unitX)
+<<<}
+}
+
+\p{We can then think of our algorithm as a “subroutine” to turn it into a solution to another problem:
+
+\diagram{300}{*}{\verb<<<|
+  dia = hcat
+    [ inout 3 "x"
+    , rect 9 4 <> text "A" # translate ((-3.5) ^& (-1)) <>
+      hcat
+      [ inout 3 "f(x)"
+      , text "B" <> rect 3 2
+      , inout 3 "y"
+      ]
+      # centerXY
+    , inout 3 "g(y)"
+    ]
+    where
+      inout l t = mconcat
+        [ centerX (text t) # translateY 0.8 # fontSizeL 0.8
+        , arrowV' (with & headLength .~ local 0.3) (l *^ unitX) # centerX
+        ]
+<<<}
+
+\ul{
+  \li{The function #{f} translates inputs for problem #{A} into inputs for problem #{B}.}
+  \li{The function #{g} translates outputs for problem #{B} into outputs for problem #{A}.}
+  \li{Note we can even allow multiple “calls” to #{B}.}
+}
+}
+
+\p{Of course, this is only useful if this really does solve problem #{A}. That is, we need the property that if #{y} is a solution of problem #{B} for input #{f(x)}, then #{g(y)} is a solution of problem #{A} for input #{x}. In this case we write #{A \leq B} (“#{A} is reducible to #{B}”). Note we can prove such a reduction without having an actual algorithm to solve problem #{B}: we just show that \em{if we had} an algorithm to solve #{B} then we could also use it to solve #{A}.}

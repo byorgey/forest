@@ -1,0 +1,10 @@
+\title{Properties of #{\leq_P}}
+\date{2026-12-03T23:10:40Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Lemma}
+\p{#{\leq_P} is [reflexive](008I) and [transitive](008P).}
+
+\proof{We can easily reduce a problem to itself using identity conversion functions, which are obviously polynomial-time. Also, if #{A \leq B} and #{B \leq C} it is easy to see that #{A \leq C} by nesting the reductions. A bit more work is required to show that the resulting nested reduction will still be polynomial, but it again boils down to the fact that polynomials are closed under substitution.}

@@ -1,0 +1,9 @@
+\date{2026-12-04T14:50:09Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Corollary}
+\p{[[00VH]], [[00UV]], and [[00V3]] are all #{\NPoly}-complete.}
+
+\proof{We have already discussed the fact that they are #{\NPoly}. Since we now know [[00X0]] #{\leq_P} [[00VI]] #{\leq_P} [[00UV]] #{\leq_P} [[00V3]] and [[00VI]] #{\leq_P} [[00VH]], by [transitivity of #{\leq_P}](00WP) they are all #{\NPoly}-hard.}

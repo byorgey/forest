@@ -1,0 +1,7 @@
+\date{2026-12-03T23:09:22Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{Intuitively, if #{A \leq_P B} then #{B} is “at least as hard as” #{A} (that is, with respect to solvability in polynomial time).}

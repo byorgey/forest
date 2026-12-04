@@ -1,0 +1,8 @@
+\import{algorithms-macros}
+
+\title{Intuition for #{\NPoly}-hardness}
+\date{2026-12-03T23:00:54Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\p{Intuitively, a problem is #{\NPoly}-hard if it is “at least as hard as everything in #{\NPoly}”. It seems reasonable that there might be some extremely hard problems which fit the bill—though how on earth would we go about proving it? To show that #{X} is #{\NPoly}-hard, we have to somehow show that \em{every} #{\NPoly} problem can be reduced to #{X}, which at first glance seems impossible.}

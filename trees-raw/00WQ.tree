@@ -1,0 +1,74 @@
+\title{[[00VI]] #{\leq_P} [[00UV]]}
+\date{2026-12-03T23:31:10Z}
+\tag{algorithms}
+\taxon{Theorem}
+
+\import{algorithms-macros}
+
+\p{Although the two problems seem totally unrelated, it turns out that we can reduce [[00VI]] to [[00UV]] (in fact, as we will see, we can reduce in the other direction as well)!}
+
+\proof{
+\p{We want to exhibit a [polynomial reduction](00WD) from [[00VI]] to [[00UV]]. That is, given a black box to solve \sc{IND-SET}, we want to show how we could use it to solve \sc{3-SAT}, using only a polynomial amount of additional work.}
+
+\p{Given a set of 3-SAT clauses, we want to find a satisfying assignment, which has to make each clause true. In order to make a clause true it suffices to choose exactly one term from each clause which will be set to \True. (Note that “setting #{\overline{x_i}} to True” of course means setting #{x_i} to \False.) However, we have to choose consistently: we can never pick both #{x_i} and #{\overline{x_i}}.}
+
+\p{We start by constructing a graph #{G} with #{3k} vertices arranged in #{k} triangles, like so:
+
+\diagram{500}{*}{\verb<<<|
+import SAT
+dia = [vtri3 "1", vtri3 "2", ellipsis, vtri3 "k"]
+  # map centerY
+  # hsep 2
+  # frame 2
+<<<}
+}
+
+\p{Each triangle corresponds to a clause, and each vertex corresponds to a term; in particular, label #{v_{ij}} by the #{j}th term from clause #{C_i}. So, for example, given the clauses ##{(x_1 \lor \overline{x_3} \lor x_4), (x_2 \lor x_1 \lor x_3), (\overline{x_1} \lor x_3 \lor \overline{x_4}),} we would start by constructing the graph
+
+\diagram{500}{*}{\verb<<<|
+import SAT
+dia = [[p 1, n 3, p 4], [p 2, p 1, p 3], [n 1, p 3, n 4]]
+  # map vtri
+  # map centerY
+  # hsep 2
+  # frame 2
+  where
+    p i = "x" ++ show i
+    n i = "¬x" ++ show i
+<<<}
+}
+
+\p{This graph always has independent sets of size #{k} (but no bigger): just pick exactly one node from each triangle. However, we don’t want to allow picking just any old combination of nodes. So we add more edges: in particular, add an edge between every pair of nodes labelled by #{x_i} and #{\overline{x_i}} for some #{i}. So our example graph becomes:
+
+\diagram{500}{*}{\verb<<<|
+import SAT
+dia = [[p 1, n 3, p 4], [p 2, p 1, p 3], [n 1, p 3, n 4]]
+  # zipWith (\c vs -> c .>> vtri vs) ["a", "b", "c"]
+  # map centerY
+  # hsep 2
+  # connectPerim' styleA
+      ("a" .> (1 :: Int)) ("c" .> (1 :: Int)) (1/8 @@ turn) (3/8 @@ turn)
+  # connectPerim' (with & arrowHead .~ noHead)
+      ("b" .> (2 :: Int)) ("c" .> (1 :: Int)) (1/8 @@ turn) (1/2 @@ turn)
+  # connectPerim' styleB
+      ("a" .> (2 :: Int)) ("b" .> (3 :: Int)) (7/8 @@ turn) (5/8 @@ turn)
+  # connectPerim' styleB
+      ("a" .> (2 :: Int)) ("c" .> (2 :: Int)) (7/8 @@ turn) (5/8 @@ turn)
+  # connectPerim' styleB
+      ("a" .> (3 :: Int)) ("c" .> (3 :: Int)) (7/8 @@ turn) (5/8 @@ turn)
+  # frame 2
+  where
+    styleA = (with & arrowShaft .~ arc xDir (-1/8 @@ turn) & arrowHead .~ noHead)
+    styleB = (with & arrowShaft .~ arc xDir (1/4 @@ turn) & arrowHead .~ noHead)
+    p i = "x" ++ show i
+    n i = "¬x" ++ show i
+<<<}
+}
+
+\p{An independent set can’t contain both endpoints of an edge. These edges therefore encode the constraint that we have to choose variables consistently: we can never choose both #{x_i} and #{\overline{x_i}}.}
+
+\p{The claim is now that this graph has an independent set of size #{\geq k} iff the original 3-SAT instance is satisfiable—and hence we can solve the original 3-SAT instance by asking our black box for whether this graph has an independent set of size #{\geq k}. If the graph has an independent set of size #{\geq k}, it must in fact have size exactly #{k} and consist of a choice of one term from each clause. Just making these terms \True will result in a satisfying assignment (variables which do not correspond to any chosen term can be set to anything, say, \False); this is well-defined because we will never have both #{x_i} and #{\overline{x_i}} selected (because of the extra edges we added). Conversely, if there is a satisfying assignment, just choose one vertex from each triangle whose label is \True under the assignment (since it is a satisfying assignment, each clause must have at least one term which is \True). Any two vertices connected by an edge are either in the same triangle (and we only pick one vertex from each triangle) or are labelled with inverse terms (and hence can’t both be labelled \True), so this is an independent set of size #{k}.}
+
+\p{Finally, this reduction does only a polynomial amount of work: given #{k} clauses we construct a graph with #{\Theta(k)} vertices and #{O(k^2)} edges.}
+
+} % proof

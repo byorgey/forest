@@ -1,0 +1,12 @@
+\title{[[00VI]] #{\leq_P} [[00VH]]}
+\date{2026-12-03T22:55:48Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{Clearly [[00VI]] #{\leq_P} [[00VH]]: any instance of [[00VI]] is in fact a valid instance of [[00VH]] as well, so the "reduction" doesn't even have to do any work.}
+
+\p{It turns out (but is extremely nonobvious!) that the other direction is true as well: \sc{SAT} #{\leq_P} \sc{3-SAT} (we will prove this eventually). So in some sense even though the special case of 3-SAT seems like it might be “easier” than the general case of SAT, it is not.}
+
+\p{Why #{3}, you ask? Because #{3} is the smallest #{k} for which #{k}-SAT is just as hard as SAT. It turns out that #{2}-SAT, where all clauses have exactly two variables, is much easier, and can even be solved in linear time. (#{1}-SAT, of course, is trivial (though not as trivial as #{0}-SAT).)}

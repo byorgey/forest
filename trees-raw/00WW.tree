@@ -1,0 +1,7 @@
+\date{2026-12-04T13:15:21Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Corollary}
+\p{If you come up with a polynomial-time algorithm to solve an #{\NPoly}-complete problem, you win $1 million.}

@@ -1,0 +1,7 @@
+\date{2026-12-04T12:40:20Z}
+\tag{algorithms}
+\taxon{Remark}
+
+\import{algorithms-macros}
+
+\p{It is \em{not} at all clear that any such problems exist at all! We could just as easily imagine a situation where there are just a bunch of problems in #{\NPoly} which are “maximally hard”—that is, no other problems in #{\NPoly} are harder—but are still not harder than \em{everything} in #{\NPoly}. Or we could imagine that the only problems harder than everything in #{\NPoly} are themselves so hard that they are not in #{\NPoly}.}

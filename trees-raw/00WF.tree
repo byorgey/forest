@@ -1,0 +1,8 @@
+\title{[[00UV]] and [[00UY]]}
+\date{2026-12-03T22:34:40Z}
+\tag{algorithms}
+\taxon{Example}
+
+\import{algorithms-macros}
+
+\p{As another simple example, we saw that [[00UV]] #{\leq_P} [[00VY]] [and vice versa](00V6): given a graph #{G = (V,E)} and natural number #{k} as input, all the translation function #{f} has to do is replace #{k} by #{|V| - k}.}

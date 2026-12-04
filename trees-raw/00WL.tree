@@ -1,0 +1,13 @@
+\title{Poly-time reducibility preserves poly-time solvability}
+\date{2026-12-03T23:03:48Z}
+\tag{algorithms}
+
+\import{algorithms-macros}
+
+\taxon{Lemma}
+\p{Suppose #{A} and #{B} are decision problems with #{A \leq_P B}. If #{B} is solvable in polynomial time, then so is #{A}.}
+
+\proof{
+  \p{Suppose we have an input #{x} to #{A} of size #{n}. Suppose the translation function #{f} (which converts #{x} into an input suitable for #{B}) takes time #{p(n)} to compute, for some polynomial #{p}. Note that this means the \em{size} of #{f}’s output is also #{O(p(n))}, since it takes #{p(n)} time and it has to produce the entire output in that time.}
+\p{Now suppose #{B} can be solved in time #{q(m)}, where #{q} is a polynomial and #{m} is the size of its input. Then the total time to solve problem #{A} on input #{x}, using the reduction to #{B}, is the time to convert the input plus the time to run #{B} on an input of size #{O(p(n))}, that is, ##{p(n) + q(p(n)).} Since #{p} and #{q} are polynomials, and polynomials are closed under addition and substitution, this is a polynomial.}
+}
