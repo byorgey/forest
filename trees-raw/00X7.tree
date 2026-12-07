@@ -1,0 +1,17 @@
+\title{Mergesort correctness proof}
+\date{2026-12-07T23:20:23Z}
+\tag{algorithms}
+\taxon{Theorem}
+
+\import{algorithms-macros}
+
+\p{\sf{mergesort} correctly returns a list which is the sorted version of its input, that is, a list containing exactly the same elements, but rearranged in nondecreasing order.}
+
+\proof{
+\p{By [srtong induction](00CM) on the length of the list #{n}.}
+\ul{
+  \li{Any list of length #{0} or #{1} is already sorted, and we can see that in this case the list is returned unchanged.}
+  \li{Otherwise, the list is length 2 or greater, and splitting it in half results in two lists of length #{< n}.  The induction hypothesis tells us that \sf{mergesort} correctly sorts any lists of length less than #{n}, so #{\mathit{xs_1'}} and #{\mathit{xs_2'}} are correctly sorted, and together they contain all the elements from the original #{\mathit{xs}}.  We then claim that \sf{merge}, when given two sorted lists as inputs, produces a sorted list containing all the same elements (for a complete proof, this fact would have to be separately proved about \sf{merge}, probably by—you guessed it—induction).
+}
+}
+}
