@@ -3,7 +3,6 @@
 \title{#{\NPoly}-completeness}
 \date{2026-12-04T12:39:39Z}
 \tag{algorithms}
-\tag{draft}
 
 \transclude{00WS}  % NP-complete
 \transclude{00WU}  % Remarks on how crazy this is
@@ -20,4 +19,4 @@
 
 % Travelling salesman is NP-complete.
 
-\transclude{00X6}
+\transclude{00X6}  % SMB

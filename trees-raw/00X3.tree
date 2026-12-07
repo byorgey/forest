@@ -1,6 +1,5 @@
 \date{2026-12-04T14:46:02Z}
 \tag{algorithms}
-\tag{draft}
 
 \import{algorithms-macros}
 
@@ -8,77 +7,32 @@
 \p{[[00VI]] is [#{\NPoly}-complete](00WS).}
 
 
-% \begin{proof}
-%   We already know 3-SAT $\in \NPoly$.  We will show it is also
-%   $\NPoly$-hard ``by reduction from \CS'', that is, we will show
-%   $\CS \leq_P \textsc{3-SAT}$. Since we know \CS is $\NPoly$-hard, by
-%   transitivity this will mean that 3-SAT is also $\NPoly$-hard.
+\proof{
+\p{We already know [[00VI]] #{\in \NPoly}. We will show it is also [#{\NPoly}-hard](00WI) “by reduction from [[00X0]]”, that is, we will show [[00X0]] #{\leq_P} [[00VI]]. Since we know CS is #{\NPoly}-hard, [by transitivity](00WR) this will mean that [[00VI]] is also #{\NPoly}-hard.}
 
-%   We are given a circuit as input, and have to decide whether it is
-%   satisfiable.  We will construct a corresponding 3-SAT instance which
-%   is satisfiable iff the original circuit is.
+\p{We are given a [[00WZ]] as input, and have to decide whether it is satisfiable. We will construct a corresponding 3-SAT instance which is satisfiable iff the original circuit is.}
 
-%   First, associate a distinct variable with each edge in the circuit.
-%   Now we will define one or more clauses for each node, where each
-%   clause has \emph{at most} three terms. To make things a bit more
-%   intuitive we will use $a \Rightarrow b$ as shorthand for
-%   $\overline{a} \lor b$.
-%   \begin{itemize}
-%   \item Given a $\neg$ node with input $x_u$ and output $x_v$,
-%     generate the two clauses $(x_u \Rightarrow \overline{x_v})$ and
-%     $(\overline{x_u} \Rightarrow x_v)$.
-%   \item Given a $\lor$ node with inputs $x_u$, $x_v$ and output $x_w$,
-%     generate the three clauses $(x_u \Rightarrow x_w)$,
-%     $(x_v \Rightarrow x_w)$, and
-%     $((\overline{x_u} \land \overline{x_v}) \Rightarrow
-%     \overline{x_w})$ (this last expression simplifies to
-%     $x_u \lor x_v \lor \overline{x_w}$, so it is a valid clause;
-%     remember clauses can contain only $\lor$, not $\land$).
-%   \item Given a $\land$ node with inputs $x_u$, $x_v$ and output
-%     $x_w$, generate the three clauses
-%     $(\overline{x_u} \Rightarrow \overline{x_w})$,
-%     $(\overline{x_v} \Rightarrow \overline{x_w})$, and $((x_u \land
-%     x_v) \Rightarrow x_w)$ (which simplifies to $\overline{x_u} \lor
-%     \overline{x_v} \lor x_w$).
-%   \item For a constant input node connected to the edge $x_u$, just
-%     generate the clause $x_u$ (if the constant is \True) or
-%     $\overline{x_u}$ (if the constant is \False).
-%   \item Finally, generate a clause containing just the variable
-%     connected to the output node (since we want the output to be
-%     true).
-%   \end{itemize}
+\p{First, associate a distinct variable with each edge in the circuit. Now we will define one or more clauses for each node, where each clause has \em{at most} three terms. To make things a bit more intuitive we will use #{a \Rightarrow b} as shorthand for #{\overline{a} \lor b}.}
 
-%   At this point it is clear that the resulting set of clauses will be
-%   satisfiable if and only if the original circuit is satisfiable,
-%   because the clauses encode exactly what will be computed throughout
-%   the entire circuit.
+\ul{
+  \li{Given a #{\neg} node with input #{x_u} and output #{x_v}, generate the two clauses #{(x_u \Rightarrow \overline{x_v})} and #{(\overline{x_u} \Rightarrow x_v)}.}
+  \li{Given a #{\lor} node with inputs #{x_u}, #{x_v} and output #{x_w}, generate the three clauses #{(x_u \Rightarrow x_w)}, #{(x_v \Rightarrow x_w)}, and #{((\overline{x_u} \land \overline{x_v}) \Rightarrow
+    \overline{x_w})} (this last expression simplifies to #{x_u \lor x_v \lor \overline{x_w}}, so it is a valid clause; remember clauses can contain only #{\lor}, not #{\land}).}
+  \li{Given a #{\land} node with inputs #{x_u}, #{x_v} and output #{x_w}, generate the three clauses #{(\overline{x_u} \Rightarrow \overline{x_w})}, #{(\overline{x_v} \Rightarrow \overline{x_w})}, and #{((x_u \land
+    x_v) \Rightarrow x_w)} (which simplifies to #{\overline{x_u} \lor
+    \overline{x_v} \lor x_w}).}
+  \li{For a constant input node connected to the edge #{x_u}, just generate the clause #{x_u} (if the constant is ) or #{\overline{x_u}} (if the constant is ).}
+  \li{Finally, generate a clause containing just the variable connected to the output node (since we want the output to be true).}
+}
 
-%   The only remaining detail is that we have to make sure each clause
-%   has exactly three terms.  To do this, first introduce four new
-%   variables, call them $z_1 \dots z_4$.  The idea is that we will
-%   force $z_1$ and $z_2$ to be \False ($z_3$ and $z_4$ exist just to
-%   help us do this), so they can be used to ``pad out'' any clauses
-%   which are too short, without affecting their meaning.
+\p{At this point it is clear that the resulting set of clauses will be satisfiable if and only if the original circuit is satisfiable, because the clauses encode exactly what will be computed throughout the entire circuit.}
 
-%   Create eight new clauses of the form
-%   $(\overline{z_i} \lor \pm z_3 \lor \pm z_4)$, where we replace $z_i$
-%   by either $z_1$ or $z_2$, and replace $\pm z_3$ by either $z_3$ or
-%   $\overline{z_3}$, and so on, and we do this in all possible ways,
-%   thus resulting in eight clauses.  Notice that these clauses force
-%   $z_1 = z_2 = \False$: no matter what values are assigned to $z_3$
-%   and $z_4$, there will be one clause of the form
-%   $(\overline{z_1} \lor \dots)$ where the $\dots$ terms are false, and
-%   hence for the clause to be satisfiable we must have $z_1 = \False$
-%   (and similarly for $z_2$).  Now, for each clause with fewer than
-%   three terms, just add $\dots \lor z_1$ or $\dots \lor z_1 \lor z_2$
-%   as appropriate to bring it up to three terms.  Since $z_1$ and $z_2$
-%   must be $\False$, this has no effect: the new, padded clause will be
-%   satisfied iff the original clause is.
+\p{The only remaining detail is that we have to make sure each clause has exactly three terms. To do this, first introduce four new variables, call them #{z_1 \dots z_4}. The idea is that we will force #{z_1} and #{z_2} to be (#{z_3} and #{z_4} exist just to help us do this), so they can be used to “pad out” any clauses which are too short, without affecting their meaning.}
 
-%   Hence we have succeeded in constructing a 3-SAT instance which is
-%   satisfiable iff the original boolean circuit is satisfiable.  The
-%   constructed 3-SAT instance has as many variables as there are edges
-%   in the circuit, and no more than $3n + 8$ clauses, where $n$ is the
-%   number of vertices in the circuit, so constructing the 3-SAT
-%   instance takes time polynomial in the size of the circuit.
-% \end{proof}
+\p{Create eight new clauses of the form #{(\overline{z_i} \lor \pm z_3 \lor \pm z_4)}, where we replace #{z_i} by either #{z_1} or #{z_2}, and replace #{\pm z_3} by either #{z_3} or #{\overline{z_3}}, and so on, and we do this in all possible ways, thus resulting in eight clauses. Notice that these clauses force #{z_1 = z_2 = \False}: no matter what values are assigned to #{z_3} and #{z_4}, there will be one clause of the form #{(\overline{z_1} \lor \dots)} where the #{\dots} terms are false, and hence for the clause to be satisfiable we must have #{z_1 = \False} (and similarly for #{z_2}). Now, for each clause with fewer than three terms, just add #{\dots \lor z_1} or #{\dots \lor z_1 \lor z_2} as appropriate to bring it up to three terms. Since #{z_1} and #{z_2} must be #{\False}, this has no effect: the new, padded clause will be satisfied iff the original clause is.}
+
+\p{Hence we have succeeded in constructing a 3-SAT instance which is satisfiable iff the original boolean circuit is satisfiable. The constructed 3-SAT instance has as many variables as there are edges in the circuit, and no more than #{3n + 8} clauses, where #{n} is the number of vertices in the circuit, so constructing the 3-SAT instance takes time polynomial in the size of the circuit.}
+
+}
+
+

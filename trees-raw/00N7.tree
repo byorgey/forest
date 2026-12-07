@@ -2,7 +2,6 @@
 \date{2026-09-24T15:24:07Z}
 \tag{algorithms}
 \taxon{Remark}
-\tag{draft}
 
 \import{algorithms-macros}
 
@@ -10,4 +9,3 @@
 
 \p{In some ways, directed graphs are actually more "fundamental" than undirected graphs.  The various ways we have to represent graphs ([adjacency matrices](00LX) and [adjacency lists](00LY)) naturally represent directed graphs, and if we want an undirected edge we essentially have to put in two directed edges, one in each direction.}
 
-% TODO: include an example directed graph drawing

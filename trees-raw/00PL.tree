@@ -1,7 +1,6 @@
 \title{Divide and conquer example: Mergesort}
 \date{2026-10-19T13:36:10Z}
 \tag{algorithms}
-\tag{draft}
 
 \import{algorithms-macros}
 
@@ -11,5 +10,4 @@
 
 \transclude{00PP}   % Mergesort algorithm
 \transclude{00PQ}   % call tree + analysis
-
-% Include inductive proof!
+\transclude{00X7}   % Correctness proof
