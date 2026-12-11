@@ -1,0 +1,38 @@
+\title{Nomic Rules}
+\put\transclude/numbered{false}
+\subtree{
+  \title{Immutable Rules}
+  \transclude{nomic-101}
+  \transclude{nomic-102}
+  \transclude{nomic-103}
+  \transclude{nomic-104}
+  \transclude{nomic-105}
+  \transclude{nomic-106}
+  \transclude{nomic-107}
+  \transclude{nomic-108}
+  \transclude{nomic-109}
+  \transclude{nomic-110}
+  \transclude{nomic-111}
+  \transclude{nomic-112}
+  \transclude{nomic-113}
+  \transclude{nomic-114}
+  \transclude{nomic-115}
+  \transclude{nomic-116}
+}
+
+\subtree{
+  \title{Mutable Rules}
+  \transclude{nomic-201}
+  \transclude{nomic-202}
+  \transclude{nomic-203}
+  \transclude{nomic-204}
+  \transclude{nomic-205}
+  \transclude{nomic-206}
+  \transclude{nomic-207}
+  \transclude{nomic-208}
+  \transclude{nomic-209}
+  \transclude{nomic-210}
+  \transclude{nomic-211}
+  \transclude{nomic-212}
+  \transclude{nomic-213}
+}
