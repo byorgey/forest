@@ -1,0 +1,48 @@
+\import{swarm-macros}
+
+\title{Weeknotes for 11 December 2026 (week 49)}
+\date{2026-12-12}
+\tag{weeknote}
+
+\put\transclude/numbered{false}
+
+\p{A couple full, interesting weeks!}
+
+\subtree{
+  \title{Research}
+
+  \p{I had a great research meeting with [[aaron-stump]], [[ryan-doenges]], and [[caden-parajuli]], and made some progress on proving some things in Agda.  We're aiming for an ICFP submission, and I look forward to having time to work on it more intensely over the next month.}
+}
+
+\subtree{
+  \title{Teaching}
+
+  \p{Last week was the final week of classes, and this week was final exams.  I'm not giving any actual final exams in any of my classes this semester, so the week consisted mostly of final project presentations (both our senior majors presenting their capstone projects, and intro programming students showing off their little games or whatever they made) and meeting with students wanting to retake old quizzes or exam questions that they have not yet passed.}
+
+  \p{I'm proud of the [notes I built in Forester for Algorithms](http://ozark.hendrix.edu/~yorgey/forest/00JF/) this semester.  The course went pretty well this year, except that I am quite certain that many of my students have been using LLMs to help them complete problem sets (which is explicitly forbidden).  I caught a few, but a lot of it doesn't rise to the level where I could easily prove anything, if they chose to deny it.  Just a general sense that I am getting many, many excellent solutions and almost no one visiting me in office hours, when in the past I used to have lots of office hour visits and lots of wonderfully confused and idiosyncratic submissions.  This has been pretty demoralizing, but next year I plan to double down on more oral exams/interviews—I did require every student to come in for a certain number of "interviews" this semester, but they weren't very formal.  Next time I will be more specific about what will happen in an interview (I will pick one or more of the problems they have submitted for them to explain, and think through an extension on the spot), and there will be a more detailed rubric for the interviews that will be part of their grade.}
+}
+
+\subtree{
+  \title{Advent of Code}
+
+  \p{As usual, I have greatly enjoyed solving [Advent of Code](https://adventofcode.com/) problems, this year again in Haskell.  I haven't had enough time to keep up, but I fully intend to finish solving all of them over the next week or two.}
+}
+
+\subtree{
+  \title{Swarm}
+
+  \p{We've continued working towards an 0.9 release of Swarm, and I've started writing some content for the help system.  Nothing too fancy, but now more than ever I love having a big human-only coding project on the side to keep chipping away at.}
+}
+
+\subtree{
+  \title{Media}
+
+  \p{I've been enjoying \em{City of Last Chances} by Adrian Tchaikovsky—a strange and interesting mix of fantasty, magic, and political realism.}
+
+  \p{I've also been enjoying playing through the [Ocarina of Time remake](https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/) (though I never actually played the original).  I'm probably about three-quarters of the way through the game at this point.}
+}
+
+\subtree{
+  \title{Piano corner}
+  \p{Last but not least, I've continued to make progress on the Bach [French Suite No. 6 in E major (BVW 817)](00R5).  The Allemande and Courante are quite solid, the Sarabande is almost there, good progress on the Gavotte, and starting to learn the Polonaise.}
+}
