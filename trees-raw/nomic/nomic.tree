@@ -2,6 +2,7 @@
 \put\transclude/numbered{false}
 \subtree{
   \title{Immutable Rules}
+  \transclude{nomic-100}
   \transclude{nomic-101}
   \transclude{nomic-102}
   \transclude{nomic-103}
@@ -31,7 +32,6 @@
   \transclude{nomic-207}
   \transclude{nomic-208}
   \transclude{nomic-209}
-
   \transclude{nomic-211}
   \transclude{nomic-212}
   \transclude{nomic-213}

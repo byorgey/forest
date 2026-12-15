@@ -1,0 +1,4 @@
+\title{100: Rules}
+\taxon{Rule}
+\p{A rule consists of a title together with one or more paragraphs of text.  The text of a rule may contain \em{italic} or \strong{bold} markup, as well as hyperlinks to [external sites](https://agoranomic.org/) or to [other rules](nomic-202).}
+\p{The title of a rule is intended only as a summary of its contents, to aid in navigation.  The meaning of a rule is determined solely by its contents, excluding the title.}
