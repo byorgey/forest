@@ -1,11 +1,9 @@
 \date{2025-10-24T23:23:50Z}
-\title{Current courses (Fall 2026)}
+\title{Upcoming courses (Spring 2027)}
 
-\p{This fall, I taught the three courses below.  Classes are
-over; just one more week of grading, dealing with academic integrity cases, and so on.}
+\p{The fall semester is finished!  In the spring, I will be teaching:}
 
 \ul{
-  \li{LBST 105, First-Year Foundations}
-  \li{CSCI 150, [Foundations of Computer Science](https://hendrix-cs.github.io/csci150/)}
-  \li{[[00JE]]}   % Algorithms
+  \li{[[0020]]}
+  \li{CSCI 360, Programming Languages}
 }
